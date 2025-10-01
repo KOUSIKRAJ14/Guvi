@@ -1,0 +1,27 @@
+
+
+body {
+	background: #f8f9fa;
+}
+
+.card {
+	box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+	border-radius: 12px;
+}
+
+.card-header {
+	border-radius: 12px 12px 0 0;
+}
+
+.form-label {
+	font-weight: 500;
+}
+
+.btn-success {
+	font-weight: 600;
+	letter-spacing: 1px;
+}
+
+#registerMsg, #loginMsg, #profileMsg {
+	min-height: 32px;
+}
